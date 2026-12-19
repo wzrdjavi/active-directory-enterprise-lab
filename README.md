@@ -24,6 +24,10 @@ User and group lifecycle management, domain joins, Group Policy, NTFS and share 
 
 Architecture and scenario documentation are available. Physical or virtual Windows Server deployment and independent verification remain planned. All incident data is fictional and no employer infrastructure is represented.
 
+## Engineering documentation
+
+[Technical documentation standard](DOCUMENTATION-STANDARD.md) — investigation methodology, command provenance, engineering decisions and verification evidence.
+
 ## Author
 
 Javier Guevara
